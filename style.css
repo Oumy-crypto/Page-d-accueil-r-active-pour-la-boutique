@@ -1,0 +1,40 @@
+/* Style personnalisé pour les images de parfum */
+.card-img-top {
+    height: 500px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+/* Effet interactif au survol */
+.card:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+/* Typographie */
+h2, h3{
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+/*les boutons*/
+.btn-luxe{
+    display: inline-block;
+    padding: 10px 28px;
+    border: 1px;
+    text-transform: uppercase;
+    font-size: 13px;
+    transition: all 0.3s ease;
+    background-color: rgb(53, 53, 73);
+    color: white;
+}
+
+.btn-luxe:hover{
+    background-color: rgb(110, 110, 156);
+}
